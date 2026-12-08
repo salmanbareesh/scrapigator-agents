@@ -12,7 +12,8 @@
 - Exports are asynchronous and run in the user's browser. Statuses: needs_approval, waiting_for_browser, queued, planning, running, paused, finished, partial, failed, cancelled. `next_step` says what the user must do.
 - Searches over 2,500 leads are split automatically. LinkedIn pacing and daily caps cannot be raised through the API.
 - Use summaries and CSV links for big lists; row pages are max 500 (REST) / 100 (MCP).
-- No messaging, connection-request or email-finding features.
+- Optional email/phone lookup on lead exports, paid per result from a prepaid balance: $0.01 per verified email, $0.04 per phone found, free when nothing is found.
+- No messaging or connection-request features.
 
 ## Optional
 - [Claude Code plugin and examples](https://github.com/salmanbareesh/scrapigator-agents)

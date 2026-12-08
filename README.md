@@ -6,7 +6,7 @@ Export LinkedIn Sales Navigator leads and accounts from **Claude, ChatGPT, Curso
 - **REST API**: `https://scrapigator.com/api/v1` ([OpenAPI](openapi/openapi.json), [docs](https://scrapigator.com/docs/api))
 - **Claude Code plugin** with skills for common workflows (this repo)
 
-Exports run in **your own Chrome extension**, with its normal pacing and daily limits. Agents only queue them; your LinkedIn login never leaves your browser. Included on every Scrapigator plan (Free keeps its 100 rows per month).
+Exports run in **your own Chrome extension**, with its normal pacing and daily limits. Agents only queue them; your LinkedIn login never leaves your browser. Included on every Scrapigator plan (Free keeps its 500 rows per month).
 
 ## What you can ask
 
